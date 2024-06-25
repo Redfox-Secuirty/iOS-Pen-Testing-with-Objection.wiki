@@ -72,7 +72,7 @@ Weak authentication mechanisms can lead to unauthorized access to user accounts.
  
 `ios jailbreak disable`
 
-![image](https://github.com/Redfox-Security/iOS-Pen-Testing-with-Objection/assets/173128884/f33792e2-ea0d-4a94-9dec-adfa8c11a63c)
+![image](https://github.com/Redfox-Secuirty/iOS-Pen-Testing-with-Objection/assets/173128884/6f42de3e-62eb-4d11-b518-e8a3198db184)
 
 This command is used to attempt to disable or bypass jailbreak detection mechanisms within an iOS app. Jailbreak detection is a security feature that some iOS apps use to check if the device they are running on has been jailbroken. 
 
